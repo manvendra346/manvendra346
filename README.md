@@ -2,7 +2,11 @@
 
 AI Infrastructure Engineer. I build and operate HPC clusters for AI workloads — provisioning GPU nodes, wiring up networking and storage, and keeping things running in production.
 
-Currently at AppPerfect Corp, Udaipur. Open to relocation.
+---
+
+📫 [LinkedIn](https://linkedin.com/in/manvendra-singh-20662b223) · manvendra2282@gmail.com
+
+*IIT Madras BS Data Science (in progress) · BTech CSE*
 
 ---
 
@@ -27,20 +31,14 @@ Currently at AppPerfect Corp, Udaipur. Open to relocation.
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![OCI](https://img.shields.io/badge/OCI-F80000?style=flat&logo=oracle&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![OCI](https://img.shields.io/badge/OCI-F80000?style=flat&logo=oracle&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
 
 ---
 
 ### Interests
 
-The systems side of AI — making GPU clusters actually useful at scale. Also interested in LLM inference, RAG pipelines, and ML infrastructure.
+The systems side of AI — making GPU clusters actually useful at scale. Also interested in LLM inference, RAG pipelines.
 
----
 
-📫 [LinkedIn](https://linkedin.com/in/manvendra-singh-20662b223) · manvendra2282@gmail.com
-
-*IIT Madras BS Data Science (in progress) · BTech CSE*

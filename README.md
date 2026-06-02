@@ -4,8 +4,6 @@ AI Infrastructure Engineer. I build and operate HPC clusters for AI workloads �
 
 ---
 
-📫 [LinkedIn](https://linkedin.com/in/manvendra-singh-20662b223) · manvendra2282@gmail.com
-
 *IIT Madras BS Data Science (in progress) · BTech CSE*
 
 ---

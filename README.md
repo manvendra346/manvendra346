@@ -15,7 +15,6 @@ AI Infrastructure Engineer. I build and operate HPC clusters for AI workloads �
 - Multi-node networking — RDMA / InfiniBand, validated with NCCL and NVBandwidth
 - Cluster automation with Terraform and Ansible
 - Storage — NFS, Lustre
-- Identity — FreeIPA, LDAP, Kerberos, SSSD
 - Observability — Prometheus, Grafana, Loki, Alertmanager
 - LLM inference benchmarking across model sizes
 

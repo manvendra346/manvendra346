@@ -4,8 +4,8 @@ HPC/AI Infrastructure Engineer. I build and operate HPC clusters for AI workload
 
 ---
 
-*IIT Madras BS Data Science*
-*College of technology and Engineering(MPUAT) BTech CSE*
+- *IIT Madras BS Data Science*
+- *College of technology and Engineering(MPUAT) BTech CSE*
 
 ---
 
